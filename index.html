@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertisseur d’unités</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav><a href="../index.html">Retour à l’accueil</a></nav>
+    <h1>Convertisseur d’unités</h1>
+    <p>Longueur, masse et température.</p>
+  </header>
+
+  <main>
+    <form id="converter" class="converter" novalidate>
+      <div class="field">
+        <label for="category">Catégorie</label>
+        <select id="category"></select>
+      </div>
+
+      <div class="field">
+        <label for="value">Valeur à convertir</label>
+        <input id="value" type="text" autocomplete="off"
+               placeholder="Exemple : 12,5" aria-describedby="error">
+        <p id="error" class="error" aria-live="polite"></p>
+      </div>
+
+      <div class="units">
+        <div class="field">
+          <label for="from">De</label>
+          <select id="from"></select>
+        </div>
+        <button id="swap" type="button">⇄ Inverser</button>
+        <div class="field">
+          <label for="to">Vers</label>
+          <select id="to"></select>
+        </div>
+      </div>
+
+      <output id="result" class="result" for="value from to"></output>
+    </form>
+    <noscript><p>Activez JavaScript pour utiliser le convertisseur.</p></noscript>
+  </main>
+</body>
+</html>
